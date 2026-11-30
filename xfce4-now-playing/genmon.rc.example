@@ -1,0 +1,5 @@
+Command=/chemin/vers/xfce4-now-playing.py
+UseLabel=0
+Text=(genmon)
+UpdatePeriod=2000
+Font=Ubuntu 10
